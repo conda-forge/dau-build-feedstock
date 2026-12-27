@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.29.1"
+  version: "0.30.0"
 
 package:
   name: dau-build
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/dau-build/dau_build-${{ version }}.tar.gz
-  sha256: 636731f08749bc2ed2b8c1b0610475be5d669690b05a7037e04ddc2b71f60c0d
+  sha256: f6a41587419e00fb97247e0da8a3695fcffb4da29453fc53f651d68f82bbc34e
 
 build:
   number: 0
